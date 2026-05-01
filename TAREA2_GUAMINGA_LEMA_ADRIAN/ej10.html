@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 10</title>
+    <style>
+        .quiz { max-width: 500px; margin: auto; background: #eee; padding: 20px; border-radius: 10px; }
+        .opcion { display: block; margin: 10px 0; padding: 10px; background: white; border: 1px solid #ccc; cursor: pointer; }
+        .opcion:hover { background: #ddd; }
+    </style>
+    <style>
+    .btn-regresar {
+        display: inline-block;
+        padding: 10px 20px;
+        margin: 20px;
+        background-color: #2c3e50;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-family: Arial, sans-serif;
+        transition: background 0.3s;
+    }
+    .btn-regresar:hover {
+        background-color: #34495e;
+    }
+</style>
+</head>
+<body>
+    <div class="quiz" id="box">
+        <h3 id="preg">¿Cuál es la capital de Ecuador?</h3>
+        <div class="opcion" onclick="check(false)">Guayaquil</div>
+        <div class="opcion" onclick="check(true)">Quito</div>
+        <div class="opcion" onclick="check(false)">Cuenca</div>
+    </div>
+    <script>
+        let score = 0;
+        function check(isCorrect) {
+            if(isCorrect) score += 20;
+            document.getElementById('box').innerHTML = `<h2>Juego Terminado</h2><p>Tu puntuación final es: ${score} / 20</p>`;
+        }
+    </script>
+    <a href="index.html" class="btn-regresar">← Volver al Menú</a>
+<hr>
+</body>
+</html>

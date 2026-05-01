@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 1</title>
+    <style>
+        body { display: flex; justify-content: center; align-items: center; height: 100vh; transition: 0.5s; font-family: sans-serif; }
+        button { padding: 15px 30px; font-size: 1.2rem; cursor: pointer; border-radius: 8px; border: none; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    </style>
+    <style>
+    .btn-regresar {
+        display: inline-block;
+        padding: 10px 20px;
+        margin: 20px;
+        background-color: #2c3e50;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-family: Arial, sans-serif;
+        transition: background 0.3s;
+    }
+    .btn-regresar:hover {
+        background-color: #34495e;
+    }
+</style>
+</head>
+<body>
+    <button onclick="cambiarFondo()">Cambiar Color de Fondo</button>
+    <script>
+        function cambiarFondo() {
+            const colores = ['#ffadad', '#ffd6a5', '#fdffb6', '#caffbf', '#9bf6ff', '#bdb2ff'];
+            const randomColor = colores[Math.floor(Math.random() * colores.length)];
+            document.body.style.backgroundColor = randomColor;
+        }
+    </script>
+    <a href="index.html" class="btn-regresar">← Volver al Menú</a>
+<hr>
+</body>
+</html>

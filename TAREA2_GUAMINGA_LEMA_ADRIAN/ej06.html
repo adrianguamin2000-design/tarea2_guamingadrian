@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 6</title>
+    <style>
+        body { max-width: 400px; margin: auto; padding: 20px; font-family: sans-serif; }
+        ul { list-style: none; padding: 0; }
+        li { background: #f9f9f9; padding: 10px; margin-top: 5px; display: flex; justify-content: space-between; align-items: center; border-radius: 5px; border: 1px solid #ddd; }
+        button.del { background: #ff4d4d; color: white; border: none; padding: 5px 10px; border-radius: 3px; cursor: pointer; }
+    </style>
+    <style>
+    .btn-regresar {
+        display: inline-block;
+        padding: 10px 20px;
+        margin: 20px;
+        background-color: #2c3e50;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-family: Arial, sans-serif;
+        transition: background 0.3s;
+    }
+    .btn-regresar:hover {
+        background-color: #34495e;
+    }
+</style>
+</head>
+<body>
+    <h2>Mis Tareas</h2>
+    <input type="text" id="t" placeholder="Nueva tarea...">
+    <button onclick="add()">Agregar</button>
+    <ul id="lista"></ul>
+    <script>
+        function add() {
+            const val = document.getElementById('t').value;
+            if(!val) return;
+            const li = document.createElement('li');
+            li.innerHTML = `${val} <button class="del" onclick="this.parentElement.remove()">Eliminar</button>`;
+            document.getElementById('lista').appendChild(li);
+            document.getElementById('t').value = '';
+        }
+    </script>
+    <a href="index.html" class="btn-regresar">← Volver al Menú</a>
+<hr>
+</body>
+</html>

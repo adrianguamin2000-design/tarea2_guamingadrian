@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 3</title>
+    <style>
+        img { width: 400px; height: 300px; border-radius: 15px; transition: transform 0.3s ease; cursor: pointer; }
+        img:hover { transform: scale(1.05); }
+    </style>
+    <style>
+    .btn-regresar {
+        display: inline-block;
+        padding: 10px 20px;
+        margin: 20px;
+        background-color: #2c3e50;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-family: Arial, sans-serif;
+        transition: background 0.3s;
+    }
+    .btn-regresar:hover {
+        background-color: #34495e;
+    }
+</style>
+</head>
+<body>
+    <div style="text-align: center; margin-top: 50px;">
+        <h2>Pasa el ratón sobre la imagen</h2>
+        <img src="https://picsum.photos/id/1018/400/300" 
+             onmouseover="this.src='https://picsum.photos/id/1015/400/300'" 
+             onmouseout="this.src='https://picsum.photos/id/1018/400/300'">
+    </div>
+    <a href="index.html" class="btn-regresar">← Volver al Menú</a>
+<hr>
+</body>
+</html>

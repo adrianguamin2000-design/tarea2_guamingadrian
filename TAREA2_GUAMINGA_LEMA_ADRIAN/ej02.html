@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 2</title>
+    <style>
+        .calc { width: 300px; margin: 50px auto; padding: 20px; background: #222; border-radius: 10px; }
+        input { width: 90%; height: 50px; margin-bottom: 10px; font-size: 1.5rem; text-align: right; padding: 5px; }
+        .btns { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+        button { padding: 20px; font-size: 1.2rem; cursor: pointer; }
+    </style>
+    <style>
+    .btn-regresar {
+        display: inline-block;
+        padding: 10px 20px;
+        margin: 20px;
+        background-color: #2c3e50;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-family: Arial, sans-serif;
+        transition: background 0.3s;
+    }
+    .btn-regresar:hover {
+        background-color: #34495e;
+    }
+</style>
+</head>
+<body>
+    <div class="calc">
+        <input type="text" id="res" readonly>
+        <div class="btns">
+            <button onclick="add('7')">7</button><button onclick="add('8')">8</button><button onclick="add('9')">9</button><button onclick="add('/')">/</button>
+            <button onclick="add('4')">4</button><button onclick="add('5')">5</button><button onclick="add('6')">6</button><button onclick="add('*')">*</button>
+            <button onclick="add('1')">1</button><button onclick="add('2')">2</button><button onclick="add('3')">3</button><button onclick="add('-')">-</button>
+            <button onclick="limpiar()">C</button><button onclick="add('0')">0</button><button onclick="calc()">=</button><button onclick="add('+')">+</button>
+        </div>
+    </div>
+    <script>
+        const r = document.getElementById('res');
+        function add(v) { r.value += v; }
+        function limpiar() { r.value = ''; }
+        function calc() { try { r.value = eval(r.value); } catch { r.value = 'Error'; } }
+    </script>
+    <a href="index.html" class="btn-regresar">← Volver al Menú</a>
+<hr>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 9</title>
+    <style>
+        #timer { font-size: 4rem; text-align: center; margin-top: 50px; color: #e94560; }
+    </style>
+    <style>
+    .btn-regresar {
+        display: inline-block;
+        padding: 10px 20px;
+        margin: 20px;
+        background-color: #2c3e50;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-family: Arial, sans-serif;
+        transition: background 0.3s;
+    }
+    .btn-regresar:hover {
+        background-color: #34495e;
+    }
+</style>
+</head>
+<body>
+    <div id="timer">00:10</div>
+    <script>
+        let seg = 10;
+        const t = document.getElementById('timer');
+        const interval = setInterval(() => {
+            seg--;
+            t.innerText = `00:${seg < 10 ? '0' + seg : seg}`;
+            if(seg <= 0) {
+                clearInterval(interval);
+                t.innerText = "¡TIEMPO AGOTADO!";
+            }
+        }, 1000);
+    </script>
+    <a href="index.html" class="btn-regresar">← Volver al Menú</a>
+<hr>
+</body>
+</html>

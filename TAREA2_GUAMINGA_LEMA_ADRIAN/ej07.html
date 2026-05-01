@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 7</title>
+    <style>
+        .menu { list-style: none; background: #333; padding: 0; display: flex; }
+        .item { position: relative; padding: 15px; color: white; cursor: pointer; }
+        .sub { display: none; position: absolute; top: 100%; left: 0; background: #444; list-style: none; padding: 0; width: 150px; }
+        .sub li { padding: 10px; border-bottom: 1px solid #555; }
+        .sub li:hover { background: #555; }
+        .mostrar { display: block; }
+    </style>
+    <style>
+    .btn-regresar {
+        display: inline-block;
+        padding: 10px 20px;
+        margin: 20px;
+        background-color: #2c3e50;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-family: Arial, sans-serif;
+        transition: background 0.3s;
+    }
+    .btn-regresar:hover {
+        background-color: #34495e;
+    }
+</style>
+</head>
+<body>
+    <ul class="menu">
+        <li class="item" onclick="toggle('s1')">Servicios
+            <ul id="s1" class="sub">
+                <li>Diseño Web</li>
+                <li>Desarrollo</li>
+            </ul>
+        </li>
+        <li class="item" onclick="toggle('s2')">Productos
+            <ul id="s2" class="sub">
+                <li>Hardware</li>
+                <li>Software</li>
+            </ul>
+        </li>
+    </ul>
+    <script>
+        function toggle(id) {
+            const el = document.getElementById(id);
+            el.classList.toggle('mostrar');
+        }
+    </script>
+    <a href="index.html" class="btn-regresar">← Volver al Menú</a>
+<hr>
+</body>
+</html>
